@@ -1,0 +1,23 @@
+name: Test Docker
+on:
+  push:
+    branches: [test-docker]
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Construire l'image
+        run: docker build -t test-taches .
+      - name: Lancer le conteneur
+        run: docker run --rm -d -p 8081:80 --name test-taches test-taches
+      - name: Tester la page
+        run: |
+          sleep 3
+          curl -f http://localhost:8081 | grep "Liste de t"
+      - name: Tester Docker Compose
+        run: |
+          docker stop test-taches
+          docker compose up -d --build
+          sleep 3
+          curl -f http://localhost:8080 | grep "Liste de t"
