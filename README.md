@@ -13,3 +13,11 @@ Application web de suivi de tâches, utilisable dans un navigateur.
 - `index.html` : structure de la page
 - `style.css` : mise en forme
 - `script.js` : comportement de l'application
+## Répartition de l'équipe
+
+| Rôle | Branche | Fichier | AKOUTE LEVI | levi-akoute |
+|---|---|---|---|---|
+| M1 – HTML | feature-html | index.html | Prénom Nom | levi-akoute |
+| M2 – CSS | feature-css | style.css | Prénom Nom | levi-akoute |
+| M3 – JavaScript | feature-js | script.js | Prénom Nom | levi-akoute |
+| M4 – Intégration | feature-readme | README.md | Prénom Nom | levi-akoute |
